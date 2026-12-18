@@ -87,7 +87,7 @@
     "<style>" +
     ":host{all:initial;position:fixed;top:0;left:0;right:0;z-index:2147483000;pointer-events:none}" +
     "*{box-sizing:border-box;font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif}" +
-    ".bar{position:relative;pointer-events:auto;z-index:2147483000;padding:10px 14px 8px;color:#c6d2e2;" +
+    ".bar{position:relative;pointer-events:auto;width:100vw;max-width:100vw;z-index:2147483000;padding:10px 14px 8px;color:#c6d2e2;" +
     "background:linear-gradient(90deg,rgba(5,7,15,.97),rgba(10,18,38,.95) 55%,rgba(5,20,16,.97));" +
     "border-bottom:1px solid rgba(56,225,255,.35);box-shadow:0 10px 34px rgba(0,0,0,.4);backdrop-filter:blur(14px)}" +
     ".row1{display:flex;align-items:center;gap:14px;width:100%}" +
@@ -145,6 +145,10 @@
     var basePad = parseFloat(getComputedStyle(document.body).paddingTop) || 0;
 
     function layout() {
+      if (document.documentElement.scrollWidth > window.innerWidth + 1) {
+        document.documentElement.style.overflowX = "clip";
+        document.body.style.overflowX = "clip";
+      }
       document.body.style.paddingTop = basePad + bar.offsetHeight + "px";
       document.documentElement.style.setProperty("--qag-fleet-h", bar.offsetHeight + "px");
       panelEl.style.top = bar.offsetHeight + 8 + "px";
