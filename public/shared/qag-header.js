@@ -41,7 +41,7 @@
       ["Pawsitive Stays", "https://pawsitive-stays.quantumaffinitygravity.com/"]
     ]],
     ["Apps & Tools", [
-      ["Aestheria", "https://aestheria.quantumaffinitygravity.com/"],
+      ["Aestheria", "https://aestheria.quantumaffinitygravity.com/app"],
       ["Meditation Medicine", "https://meditation-medicine.quantumaffinitygravity.com/"],
       ["QAG SaaS", "https://saas.quantumaffinitygravity.com/"],
       ["QACTS", "https://qacts.quantumaffinitygravity.com/"],
