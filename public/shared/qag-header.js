@@ -53,7 +53,12 @@
   var script = document.currentScript;
   var siteLabel = (script && script.getAttribute("data-site")) || "";
 
-  function isActive(url) { return new URL(url).hostname === host; }
+  function isActive(url) {
+    var u = new URL(url);
+    if (u.hostname !== host) return false;
+    if (u.pathname !== "/") return location.pathname.indexOf(u.pathname) === 0;
+    return host !== "quantumaffinitygravity.com" || location.pathname === "/";
+  }
   var startGroup = 0;
   GROUPS.forEach(function (g, i) {
     g[1].forEach(function (l) { if (isActive(l[1])) startGroup = i; });
@@ -141,6 +146,7 @@
 
     function layout() {
       document.body.style.paddingTop = basePad + bar.offsetHeight + "px";
+      document.documentElement.style.setProperty("--qag-fleet-h", bar.offsetHeight + "px");
       panelEl.style.top = bar.offsetHeight + 8 + "px";
     }
     layout();

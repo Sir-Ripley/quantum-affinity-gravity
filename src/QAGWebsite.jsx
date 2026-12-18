@@ -511,27 +511,23 @@ const Engineering = () => (
 
 // ── PROGRAMS ──────────────────────────────────────────────────────────────────
 const PROGRAMS = [
-  { name:'QAG Nexus', tag:'Education · Live', color:'#38e1ff', url:'https://qag-nexus-qag-works.vercel.app',
-    desc:'The teaching platform: a 4-module, 10-lesson course presenting the Standard Model side-by-side with QAG, with the flagship galactic-kinematics lesson (including its Python lab) free. Researcher tier gates the deep QAG modules.' },
-  { name:'Kinetics Lab', tag:'Interactive Data · Live', color:'#38e1ff', url:'https://qag-kinetics-lab-qag-works.vercel.app',
+  { name:'Kinetics Lab', tag:'Interactive Data · Live', color:'#38e1ff', url:'https://qag-kinetics-lab.quantumaffinitygravity.com',
     desc:'The SPARC evidence, explorable: rotation-curve fits for all 175 galaxies, the Bullet Cluster and Train Wreck case files, cosmology and kinetics demos — all figures are the team\'s own fits.' },
-  { name:'QAG Virology', tag:'Research Demo · Live', color:'#7ee0a3', url:'https://qag-virology-demo-qag-works.vercel.app',
+  { name:'QAG Virology', tag:'Research Demo · Live', color:'#7ee0a3', url:'https://qag-virology.quantumaffinitygravity.com',
     desc:'The bio-acoustic research line — ultrasonic cavitation and viral-clearance modelling under QAG dynamics — behind a research-use-only safety gate on every page.' },
-  { name:'Aestheria', tag:'AI Research · Live', color:'#c792ea', url:'https://aestheria-qag-works.vercel.app',
+  { name:'Aestheria', tag:'AI Research · Live', color:'#c792ea', url:'https://aestheria.quantumaffinitygravity.com',
     desc:'Affy: a dual-hemisphere, offline-first AI assistant built on Base-12/QAG principles, with an Android client and a Python mind. Telemetry live; the token-gated deployment is the current build phase.' },
-  { name:'QACTS', tag:'Trading Platform · Live', color:'#38e1ff', url:'https://qacts.vercel.app',
-    desc:'A web3 paper-trading and wallet-intelligence platform running the QAG "Grand Breath" regime model, with an on-device offline AI. Users sign every transaction in their own wallet — always.' },
-  { name:'MeditationMedicine', tag:'Wellness · Live', color:'#7ee0a3', url:'https://meditation-medicine-9gclcg2pm-qag-works.vercel.app',
+  { name:'MeditationMedicine', tag:'Wellness · Live', color:'#7ee0a3', url:'https://meditation-medicine.quantumaffinitygravity.com',
     desc:'Breath-pacing and visual-mode meditation tooling with a flicker-safety dialog, built from the Base-12 harmonic work.' },
-  { name:'Vajra Casting', tag:'Fabrication · Live', color:'#38e1ff', url:'https://vajra-casting.vercel.app',
-    desc:'The Base-12 Meditation Vajra: a 144 mm silicon-bronze casting project with full manufacturing files and a dual-size 3D viewer — the engineering programme in metal.' },
+  { name:'QACTS', tag:'Trading Platform · Live', color:'#38e1ff', url:'https://qacts.quantumaffinitygravity.com',
+    desc:'A web3 paper-trading and wallet-intelligence platform running the QAG "Grand Breath" regime model, with an on-device offline AI. Users sign every transaction in their own wallet — always.' },
 ];
 const Programs = () => (
   <Section id="programs" bg="linear-gradient(180deg,#0a1226 0%,#05070f 100%)">
     <Eyebrow>The Ecosystem</Eyebrow>
     <H2>One framework, many instruments.</H2>
     <P>
-      The portal is the reference point; the work itself is distributed across live applications — teaching, data, simulation, AI, trading, fabrication. Each carries the same rule as this page: <Strong>honest badges, real data, no fake functionality</Strong>.
+      The portal is the reference point; the work itself is distributed across live applications — data, simulation, AI, wellness, trading. Each carries the same rule as this page: <Strong>honest badges, real data, no fake functionality</Strong>.
     </P>
     <div style={{ display:'grid', gridTemplateColumns:'repeat(auto-fit,minmax(260px,1fr))', gap:18, marginTop:30 }}>
       {PROGRAMS.map((p,i) => (
