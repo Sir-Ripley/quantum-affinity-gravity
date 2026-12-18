@@ -117,7 +117,7 @@
     ".panel.open{display:grid}.panel h2{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#38e1ff;margin:4px 0 8px}" +
     ".panel a{display:block;text-decoration:none;color:#c6d2e2;font-size:14px;padding:6px 8px;border-radius:8px}" +
     ".panel a:hover{background:rgba(56,225,255,.13);color:#fff}.panel a.active{background:rgba(0,230,118,.25);color:#fff}" +
-    "@media(max-width:640px){.brand small{display:none}.brand b{font-size:13.5px}.bar{padding:8px 10px 6px}.all{padding:7px 10px}.tab{padding:6px 10px}}" +
+    "@media(max-width:640px){.brand small{display:none}.brand b{font-size:13.5px}.bar{padding:8px 10px 6px}.all{padding:7px 10px;order:2}.tab{padding:6px 10px}.row1{flex-wrap:wrap;row-gap:2px}.brand{flex:1 1 auto}.tabs{order:3;flex:1 1 100%}}" +
     "@media(prefers-reduced-motion:reduce){*{transition:none!important}}" +
     "</style>" +
     '<header class="bar">' +
@@ -152,8 +152,12 @@
     layout();
     window.addEventListener("resize", layout);
 
-    var active = root.querySelector(".pill.active");
-    if (active) active.scrollIntoView({ block: "nearest", inline: "center" });
+    function reveal(container, el) {
+      if (!container || !el) return;
+      container.scrollLeft = Math.max(0, el.offsetLeft - (container.clientWidth - el.offsetWidth) / 2);
+    }
+    reveal(root.querySelector(".tabs"), root.querySelector(".tab[aria-selected='true']"));
+    reveal(pillsEl, root.querySelector(".pill.active"));
 
     root.querySelectorAll(".tab").forEach(function (tab) {
       tab.addEventListener("click", function () {
@@ -163,6 +167,7 @@
         });
         pillsEl.innerHTML = pills(i);
         pillsEl.scrollLeft = 0;
+        reveal(root.querySelector(".tabs"), tab);
       });
     });
 
