@@ -85,25 +85,25 @@
 
   root.innerHTML =
     "<style>" +
-    ":host{all:initial}" +
+    ":host{all:initial;position:fixed;top:0;left:0;right:0;z-index:2147483000;pointer-events:none}" +
     "*{box-sizing:border-box;font-family:Inter,system-ui,-apple-system,'Segoe UI',sans-serif}" +
-    ".bar{position:fixed;inset:0 0 auto 0;z-index:2147483000;padding:10px 14px 8px;color:#c6d2e2;" +
+    ".bar{position:relative;pointer-events:auto;z-index:2147483000;padding:10px 14px 8px;color:#c6d2e2;" +
     "background:linear-gradient(90deg,rgba(5,7,15,.97),rgba(10,18,38,.95) 55%,rgba(5,20,16,.97));" +
     "border-bottom:1px solid rgba(56,225,255,.35);box-shadow:0 10px 34px rgba(0,0,0,.4);backdrop-filter:blur(14px)}" +
-    ".row1{display:flex;align-items:center;gap:14px}" +
+    ".row1{display:flex;align-items:center;gap:14px;width:100%}" +
     ".brand{display:flex;align-items:center;gap:10px;text-decoration:none;white-space:nowrap;flex:0 0 auto}" +
     ".orb{width:32px;height:32px;border-radius:50%;flex:0 0 auto;background:radial-gradient(circle at 35% 35%,#fff 0 8%,#7ef3ff 22%,#38e1ff 48%,#00E676 72%,#05070f 92%);" +
     "box-shadow:0 0 18px rgba(56,225,255,.7),inset -6px -6px 12px rgba(0,0,0,.5)}" +
     ".brand b{font-size:16px;color:#dbe4ff;letter-spacing:.01em}" +
     ".brand small{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#8b96b3}" +
-    ".tabs{flex:1 1 auto;display:flex;gap:6px;overflow-x:auto;overflow-y:hidden;padding:4px 2px;scrollbar-width:thin;scrollbar-color:rgba(56,225,255,.55) transparent;-webkit-overflow-scrolling:touch}" +
+    ".tabs{flex:1 1 auto;min-width:0;display:flex;gap:6px;overflow-x:auto;overflow-y:hidden;padding:4px 2px;scrollbar-width:thin;scrollbar-color:rgba(56,225,255,.55) transparent;-webkit-overflow-scrolling:touch}" +
     ".tabs::-webkit-scrollbar,.pills::-webkit-scrollbar{height:4px}" +
     ".tabs::-webkit-scrollbar-thumb,.pills::-webkit-scrollbar-thumb{background:rgba(56,225,255,.5);border-radius:99px}" +
     ".tab{cursor:pointer;white-space:nowrap;border-radius:999px;padding:7px 13px;font-size:12.5px;font-weight:700;" +
     "border:1px solid rgba(56,225,255,.45);background:transparent;color:#c6d2e2;transition:.15s}" +
     ".tab:hover{border-color:#38e1ff;color:#fff}" +
     ".tab[aria-selected='true']{background:linear-gradient(90deg,#38e1ff,#00E676);color:#04121a;border-color:transparent}" +
-    ".all{flex:0 0 auto;cursor:pointer;border:1px solid rgba(0,230,118,.5);background:rgba(0,230,118,.14);color:#dbe4ff;" +
+    ".all{flex:0 0 auto;margin-left:auto;cursor:pointer;border:1px solid rgba(0,230,118,.5);background:rgba(0,230,118,.14);color:#dbe4ff;" +
     "border-radius:999px;padding:8px 13px;font-size:13px;font-weight:600}.all:hover{background:rgba(0,230,118,.28)}" +
     ".pills{display:flex;gap:6px;overflow-x:auto;overflow-y:hidden;padding:8px 2px 4px;scrollbar-width:thin;scrollbar-color:rgba(56,225,255,.55) transparent;-webkit-overflow-scrolling:touch;" +
     "mask-image:linear-gradient(90deg,transparent,#000 16px,#000 calc(100% - 16px),transparent)}" +
@@ -117,7 +117,7 @@
     ".panel.open{display:grid}.panel h2{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#38e1ff;margin:4px 0 8px}" +
     ".panel a{display:block;text-decoration:none;color:#c6d2e2;font-size:14px;padding:6px 8px;border-radius:8px}" +
     ".panel a:hover{background:rgba(56,225,255,.13);color:#fff}.panel a.active{background:rgba(0,230,118,.25);color:#fff}" +
-    "@media(max-width:640px){.brand small{display:none}.brand b{font-size:13.5px}.bar{padding:8px 10px 6px}.all{padding:7px 10px;order:2}.tab{padding:6px 10px}.row1{flex-wrap:wrap;row-gap:2px}.brand{flex:1 1 auto}.tabs{order:3;flex:1 1 100%}}" +
+    "@media(max-width:640px){.brand small{display:none}.brand b{font-size:13.5px}.bar{padding:8px 10px 6px}.all{padding:7px 10px;order:2}.tab{padding:6px 10px}.row1{flex-wrap:wrap;row-gap:2px}.brand{flex:0 1 auto;min-width:0}.tabs{order:3;flex:1 1 100%}}" +
     "@media(prefers-reduced-motion:reduce){*{transition:none!important}}" +
     "</style>" +
     '<header class="bar">' +
