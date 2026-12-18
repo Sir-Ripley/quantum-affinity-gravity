@@ -111,7 +111,7 @@
     ".pill:hover{background:rgba(56,225,255,.13);border-color:rgba(56,225,255,.35);color:#fff}" +
     ".pill.active{background:linear-gradient(90deg,#38e1ff,#00E676);color:#04121a;font-weight:700}" +
     ".tab:focus-visible,.all:focus-visible,.pill:focus-visible,.panel a:focus-visible{outline:2px solid #38e1ff;outline-offset:2px}" +
-    ".panel{position:fixed;right:12px;z-index:2147483001;width:min(760px,calc(100vw - 24px));max-height:min(72vh,640px);overflow:auto;" +
+    ".panel{pointer-events:auto;position:fixed;right:12px;z-index:2147483001;width:min(760px,calc(100vw - 24px));max-height:min(72vh,640px);overflow:auto;" +
     "display:none;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px 22px;padding:18px;border-radius:18px;" +
     "background:rgba(5,7,15,.98);border:1px solid rgba(56,225,255,.4);box-shadow:0 24px 60px rgba(0,0,0,.55);color:#c6d2e2}" +
     ".panel.open{display:grid}.panel h2{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#38e1ff;margin:4px 0 8px}" +
