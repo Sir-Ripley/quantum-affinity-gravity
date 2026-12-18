@@ -29,7 +29,7 @@
       ["Virology Lab", "https://qag-virology.quantumaffinitygravity.com/"],
       ["Carbon Capture", "https://qag-carbon-capture.quantumaffinitygravity.com/"],
       ["Research Archive", "https://docs.quantumaffinitygravity.com/"],
-      ["Research Colabs", "https://qag-colabs-qag-works.vercel.app/"]
+      ["Research Colabs", "https://colabs.quantumaffinitygravity.com/"]
     ]],
     ["Data", [
       ["Data API", "https://api.quantumaffinitygravity.com/"],
