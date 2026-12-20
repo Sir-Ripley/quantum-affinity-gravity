@@ -44,6 +44,7 @@
       ["Aestheria", "https://aestheria.quantumaffinitygravity.com/app"],
       ["Meditation Medicine", "https://meditation-medicine.quantumaffinitygravity.com/"],
       ["QAG SaaS", "https://saas.quantumaffinitygravity.com/"],
+      ["3D Assistant", "https://3d-assistant.quantumaffinitygravity.com/"],
       ["QACTS", "https://qacts.quantumaffinitygravity.com/"],
       ["Barter-Hut", "https://barter-hut.quantumaffinitygravity.com/"]
     ]]
